@@ -1,0 +1,22 @@
+{
+  "name": "nextjs-mail-letters",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "letter": "node scripts/letter.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "mailmanapi": "^1.11.5",
+    "next": "^16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}
